@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ico/check-mark-3-16.ico</file>
+        <file>ico/DISK04.ICO</file>
+        <file>ico/FACE01.ICO</file>
+        <file>ico/FACE02.ICO</file>
+        <file>ico/FACE03.ICO</file>
+        <file>ico/FACE04.ICO</file>
+        <file>ico/FACE05.ICO</file>
+        <file>ico/ICON-2.png</file>
+        <file>ico/ICON-8.png</file>
+        <file>ico/JZ.jpg</file>
+        <file>ico/le.png</file>
+        <file>ico/moneybox-32.ico</file>
+        <file>ico/POINT06.ICO</file>
+        <file>ico/POINT07.ICO</file>
+        <file>ico/SUN.ICO</file>
+        <file>ico/TRASH01.ICO</file>
+        <file>ico/TX1.jpg</file>
+        <file>ico/TX2.png</file>
+        <file>ico/TX3.jpg</file>
+        <file>ico/TX4.jpg</file>
+        <file>ico/TX5.jpg</file>
+        <file>ico/TX6.jpg</file>
+        <file>ico/WATCH01.ICO</file>
+    </qresource>
+</RCC>
